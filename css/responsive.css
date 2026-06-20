@@ -1,0 +1,24 @@
+@media(max-width:768px){
+
+.filters{
+
+flex-direction:column;
+align-items:center;
+
+}
+
+.filters input,
+.filters select{
+
+width:90%;
+}
+
+.overlay h1{
+font-size:2rem;
+}
+
+.hero{
+height:250px;
+}
+
+}

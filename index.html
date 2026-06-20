@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Job Opportunities Portal</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+<header class="hero">
+
+<div class="overlay">
+
+<h1>Job Opportunities Portal</h1>
+
+<p>Find Your Dream Job Today</p>
+
+<button id="themeToggle">
+🌙 Dark Mode
+</button>
+
+</div>
+
+</header>
+
+<section class="filters">
+
+<input
+type="text"
+id="searchInput"
+placeholder="Search jobs...">
+
+<select id="locationFilter">
+<option value="All">All Locations</option>
+</select>
+
+<select id="companyFilter">
+<option value="All">All Companies</option>
+</select>
+
+</section>
+
+<section id="jobContainer"></section>
+
+<div id="pagination"></div>
+
+<script src="js/api.js"></script>
+<script src="js/filter.js"></script>
+<script src="js/pagination.js"></script>
+<script src="js/darkmode.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>

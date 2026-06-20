@@ -1,0 +1,58 @@
+[
+{
+"id":1,
+"title":"Frontend Developer",
+"company":"Google",
+"location":"Chennai",
+"salary":"8 LPA"
+},
+{
+"id":2,
+"title":"Backend Developer",
+"company":"Amazon",
+"location":"Bangalore",
+"salary":"10 LPA"
+},
+{
+"id":3,
+"title":"Full Stack Developer",
+"company":"Microsoft",
+"location":"Hyderabad",
+"salary":"12 LPA"
+},
+{
+"id":4,
+"title":"UI Developer",
+"company":"Infosys",
+"location":"Pune",
+"salary":"7 LPA"
+},
+{
+"id":5,
+"title":"React Developer",
+"company":"TCS",
+"location":"Chennai",
+"salary":"9 LPA"
+},
+{
+"id":6,
+"title":"Java Developer",
+"company":"Wipro",
+"location":"Hyderabad",
+"salary":"8 LPA"
+},
+{
+"id":7,
+"title":"Software Engineer",
+"company":"Accenture",
+"location":"Bangalore",
+"salary":"11 LPA"
+},
+{
+"id":8,
+"title":"Data Analyst",
+"company":"IBM",
+"location":"Chennai",
+"salary":"7.5 LPA"
+}
+]
